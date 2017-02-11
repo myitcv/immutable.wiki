@@ -154,7 +154,3 @@ type ImmutableMap<T, K, V> interface {
 
 }
 ```
-
-## Best practice
-
-Please see https://dev-int.modelogiq.com/common/x/blob/master/g/example/example.go
