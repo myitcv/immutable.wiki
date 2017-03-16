@@ -51,7 +51,7 @@ type _Imm_Banana struct {
 }
 ```
 
-For each field in this template, with name `N` and type `X`, the generated immutable struct "implements" the following interface:
+For each field in this template, with name `N` and type `X`, the generated immutable struct "implements" the following "interface":
 
 ```go
 type ImmutableStructField /*<T, X>*/ interface {
