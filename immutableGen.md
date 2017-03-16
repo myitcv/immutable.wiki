@@ -4,7 +4,7 @@ _Note we quoted use of the terms "implement" and "interface"; as you will see be
 
 ## The common immutable "interface"
 
-Immutable struct, slice and map types all implement the following "interface":
+Immutable struct, slice and map types all "implement" the following "interface":
 
 ```go
 type Immutable<T> interface {
