@@ -1,4 +1,4 @@
-`immutableGen` is an [untyped Go generator](https://github.com/myitcv/gogenerate/wiki/Go-Generate-Notes) that generates immutable struct, slice and map types from template type specs that have the name `_Imm_*`. All such generated types "implement" a common immutable "interface" as well as providing functions and methods specific to the type (struct, map or slice). 
+`immutableGen` is an [untyped Go generator](https://github.com/myitcv/gogenerate/wiki/Go-Generate-Notes) that generates immutable struct, slice and map types from template type specs that have a `_Imm_*` prefix. All such generated types "implement" a common immutable "interface" as well as providing functions and methods specific to the type (struct, map or slice). 
 
 _Note we quoted use of the terms "implement" and "interface"; as you will see below, the "interface" described is a Go interface presented as if the language, and interfaces in particular, supported [generics](https://en.wikipedia.org/wiki/Generic_programming). The authors are quite comfortable with the lack of generics in the language, we instead use this technique as a succinct way of documenting the behaviour of `immutableGen`_
 
