@@ -68,6 +68,14 @@ type ImmutableStructField /*<T, X>*/ interface {
 
 ## Immutable slices
 
+Considering the template:
+
+```go
+type _Imm_T []V
+```
+
+then the resulting type `T` "implements" the immutable slice "interface":
+
 ```go
 type ImmutableSlice /*<T, V>*/ interface {
 
@@ -104,8 +112,16 @@ type ImmutableSlice /*<T, V>*/ interface {
 }
 ```
 
-
 ## Immutable maps
+
+Considering the template:
+
+```go
+type _Imm_T map[K]V
+```
+
+then the resulting type `T` "implements" the immutable map "interface":
+
 
 ```go
 type ImmutableMap /*<T, K, V>*/ interface {
