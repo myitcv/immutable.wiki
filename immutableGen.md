@@ -160,7 +160,3 @@ type ImmutableMap<T, K, V> interface {
     ToMap() map[K]V
 }
 ```
-
-## Best practice
-
-Please see https://dev-int.modelogiq.com/common/x/blob/master/g/example/example.go
