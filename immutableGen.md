@@ -13,8 +13,8 @@ type Immutable /*<T>*/ interface {
    //
    Mutable() bool
 
-   // IsDeeplyNonMutable indicates whether the receiver and any immutable type
-   // values it references are all not Mutable()
+   // IsDeeplyNonMutable indicates whether the receiver and all immutable type
+   // values it references are not Mutable()
    //
    IsDeeplyNonMutable() bool
 
