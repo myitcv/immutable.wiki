@@ -16,7 +16,7 @@ type Immutable /*<T>*/ interface {
    // IsDeeplyNonMutable indicates whether the receiver and all immutable type
    // values it transitively references are not Mutable()
    //
-   IsDeeplyNonMutable() bool
+   IsDeeplyNonMutable(seen map[interface{}]bool) bool
 
    // AsMutable returns a mutable copy of the receiver in case the receiver is
    // immutable, or the receiver in case it is already mutable.
