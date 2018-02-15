@@ -138,9 +138,9 @@ type ImmutableMap /*<T, K, V>*/ interface {
    //
    NewT(inits ...func(m *T)) *T
 
-   // NewTMapCap returns an immutable map with capacity l.
+   // NewTCap returns an immutable map with capacity l.
    //
-   NewTMapCap(l int) *T
+   NewTCap(l int) *T
 
    // Len returns the length of the immutable map.
    Len() int
