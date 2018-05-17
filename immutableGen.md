@@ -82,16 +82,17 @@ type _Imm_T []V
 then the resulting type `T` "implements" the immutable slice "interface":
 
 ```go
+// NewT returns an immutable slice, with Mutable() == false, containing the
+// provided elements
+//
+func NewT(s ...V) *T
+
+// NewTLen returns an immutable slice, with Mutable() == false, of length 
+//
+func NewTLen(l int) *T
+
+
 type ImmutableSlice /*<T, V>*/ interface {
-
-   // NewT returns an immutable slice, with Mutable() == false, containing the
-   // provided elements
-   //
-   NewT(s ...V) *T
-
-   // NewTLen returns an immutable slice, with Mutable() == false, of length l.
-   //
-   NewTLen(l int) *T
 
    // Len returns the length of the immutable slice.
    //
@@ -129,18 +130,18 @@ then the resulting type `T` "implements" the immutable map "interface":
 
 
 ```go
+// NewT returns an immutable map with capacity 0 if there are no arguments.
+// Where len(inits) > 0, NewT returns the result of applying each of the
+// init functions to the value v := NewT().AsMutable(), before returning the
+// value v.AsImmutable(nil)
+//
+func NewT(inits ...func(m *T)) *T
+
+// NewTCap returns an immutable map with capacity l.
+//
+func NewTCap(l int) *T
+
 type ImmutableMap /*<T, K, V>*/ interface {
-
-   // NewT returns an immutable map with capacity 0 if there are no arguments.
-   // Where len(inits) > 0, NewT returns the result of applying each of the
-   // init functions to the value v := NewT().AsMutable(), before returning the
-   // value v.AsImmutable(nil)
-   //
-   NewT(inits ...func(m *T)) *T
-
-   // NewTCap returns an immutable map with capacity l.
-   //
-   NewTCap(l int) *T
 
    // Len returns the length of the immutable map.
    Len() int
