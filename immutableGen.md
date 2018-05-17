@@ -85,12 +85,11 @@ then the resulting type `T` "implements" the immutable slice "interface":
 // NewT returns an immutable slice, with Mutable() == false, containing the
 // provided elements
 //
-func NewT(s ...V) *T
+func NewT(s ...V) *T {}
 
 // NewTLen returns an immutable slice, with Mutable() == false, of length 
 //
-func NewTLen(l int) *T
-
+func NewTLen(l int) *T {}
 
 type ImmutableSlice /*<T, V>*/ interface {
 
@@ -135,11 +134,11 @@ then the resulting type `T` "implements" the immutable map "interface":
 // init functions to the value v := NewT().AsMutable(), before returning the
 // value v.AsImmutable(nil)
 //
-func NewT(inits ...func(m *T)) *T
+func NewT(inits ...func(m *T)) *T {}
 
 // NewTCap returns an immutable map with capacity l.
 //
-func NewTCap(l int) *T
+func NewTCap(l int) *T {}
 
 type ImmutableMap /*<T, K, V>*/ interface {
 
